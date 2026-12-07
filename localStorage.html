@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Local Storage</title>
+    <script src="javascript/localStorage.js" defer></script>
+</head>
+<body>
+    <a href="portfolio.html">Portfolio</a>
+    <h1>Save Grades</h1>
+    <label>LRN</label>
+    <input type="text" id="txtLRN" maxlength="12">
+    <label>Name</label>
+    <input type="text" id="txtName">
+    <label>Subject</label>
+    <input type="text" id="txtSubject">
+    <label>Grade</label>
+    <input type="number" id="txtGrade" min="0" max="100">
+    <input type="button" id="btnSave" value="Save">
+    <br>
+    <br>
+    <label>Search</label>
+    <input type="text" id="txtSearch" placeholder="LRN, name, subject">
+    <input type="button" id="btnShowAll" value="Show All">
+    <p id="recordCount"></p>
+    <p id="message"></p>
+
+    <table border="1">
+        <tr>
+            <th>LRN</th>
+            <th>Name</th>
+            <th>Subject</th>
+            <th>Grade</th>
+
+            <th>Action</th>
+
+        </tr>
+        <tbody id="tableBody"></tbody>
+    </table>
+
+</body>
+</html>
