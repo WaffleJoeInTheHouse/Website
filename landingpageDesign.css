@@ -1,3 +1,8 @@
+/* NavBar Section */
+.header-main {
+    width: 100%;
+}
+
 .navbar {
  background-color: #3caf4b; /* Primary Navy */
  width: 100%;
@@ -54,6 +59,19 @@
  border-bottom: 4px solid #FFC107;
 }
 
+.page-wrapper {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.body-main {
+    flex: 1 0 auto;
+    width: 100%;
+    box-sizing: border-box;
+    padding-bottom: 32px;
+}
+
 /*body{
     background-color: rgb(121, 143, 41);
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
@@ -64,6 +82,8 @@
     font-family: Arial, Helvetica, sans-serif;
     background-color: #f4f4f4;
 }*/
+
+/* Portfolio Section */
 
 .portfolio-main {
     max-width: 1120px;
@@ -132,15 +152,17 @@
     text-decoration: underline;
 }*/
 
+/* Footer Section */
+.footer-main {
+    margin-top: auto;
+    width: 100%;
+}
+
 .footer {
-    position: fixed;
     background-color: #e8f5e9; 
     color: #1b5e20;        
     font-family: "Segoe UI", sans-serif;
-    bottom: 0;
-    position: absolute;
     width: 100%;
-    left: 0;
 }
 
 .footer-content {
@@ -149,7 +171,7 @@
     justify-content: space-between;
     align-items: center;
     padding: 20px 8%;
-    height: 25%;
+    min-height: 190px;
     gap: 20px
 }
 
@@ -202,7 +224,7 @@
 }
 
 .about-container {
-	max-width: 760px;
+	max-width: 500px;
 	margin: 35px auto;
 	padding: 0 20px;
 }
@@ -243,6 +265,11 @@
 }
 
 /* jQuery UI Tabs Styling */
+#tabs.ui-tabs .ui-tabs-nav {
+	display: flex;
+	flex-wrap: wrap;
+}
+
 #tabs.ui-tabs .ui-tabs-nav .ui-tabs-tab {
 	background: #46ec46;
 	border: 1px solid #ccc;
@@ -250,7 +277,6 @@
 
 #tabs.ui-tabs .ui-tabs-nav li {
 	list-style: none;
-	float: left;
 	position: relative;
 	top: 0;
 	margin: 1px .2em 0 0;
@@ -273,4 +299,3 @@
 	color: #212529;
 	border: 1px solid #ccc;
 }
-
