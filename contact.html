@@ -1,137 +1,205 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-	<meta charset="UTF-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<title>Contact</title>
-	<link rel="stylesheet" href="landingpageDesign.css">
-	<style>
-		.contact-main {
-			max-width: 680px;
-			margin: 36px auto;
-			padding: 0 20px;
-		}
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery</title>
+    <link rel="stylesheet" href="landingpageDesign.css">
+    <style>
+         .carousel { 
+            max-width: 800px; 
+            margin: 0 auto; 
+        }
 
-		.contact-container {
-			background-color: #ffffff;
-			border: 1px solid #d7e8da;
-			border-top: 6px solid #3caf4b;
-			border-radius: 10px;
-			padding: 32px 24px;
-			text-align: center;
-			box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
-		}
+        .slides { 
+            position: relative; 
+            aspect-ratio: 16 / 9;
+            overflow: hidden; 
+            background: #000; 
+            border-radius: 8px; 
+        }
 
-		.contact-container h1 {
-			color: #043e1a;
-			margin-bottom: 10px;
-		}
+        .slide { 
+            position: absolute; 
+            inset: 0; 
+            margin: 0; 
+        }
 
-		.contact-intro {
-			color: #444444;
-			margin-bottom: 22px;
-		}
+        .slide img { 
+            width: 100%; 
+            height: 100%; 
+            object-fit: cover; 
+            display: block; 
+        }
 
-		.contact-info {
-			background-color: #e8f5e9;
-			border-radius: 8px;
-			padding: 18px;
-			margin-bottom: 22px;
-			line-height: 1.8;
-			color: #1b5e20;
-		}
+        .slide figcaption { 
+            position: absolute; 
+            left: 0; right: 0; 
+            bottom: 0; 
+            padding: 12px 16px; 
+            background: rgba(0, 0, 0, 0.55); 
+            color: #fff; 
+        }
 
-		.contact-info a {
-			color: #065524;
-			font-weight: 600;
-			text-decoration: none;
-		}
+        .nav { 
+            position: absolute; 
+            top: 50%; 
+            transform: translateY(-50%); 
+            z-index: 5; 
+            border: none; 
+            background: rgba(0, 0, 0, 0.5); 
+            color: #fff; 
+            font-size: 24px; 
+            padding: 10px 14px; 
+            cursor: pointer;
+        }
 
-		.contact-info a:hover {
-			text-decoration: underline;
-		}
+        .nav:hover { background: rgba(0, 0, 0, 0.8); } 
+        .prev { left: 8px; } 
+        .next { right: 8px; }
 
-		.contact-socials {
-			display: flex;
-			justify-content: center;
-			gap: 14px;
-			flex-wrap: wrap;
-		}
+        .dots { 
+            text-align: center; 
+            padding: 12px 0; }
+        .dot { 
+            width: 12px; 
+            height: 12px; 
+            margin: 0 5px; 
+            padding: 0; 
+            border: none; 
+            border-radius: 50%; 
+            background: #b8b8b8; 
+            cursor: pointer; 
+        }
 
-		.contact-socials a {
-			padding: 8px 16px;
-			background-color: #3caf4b;
-			color: #ffffff;
-			text-decoration: none;
-			border-radius: 6px;
-			font-weight: 600;
-		}
-
-		.contact-socials a:hover {
-			background-color: #299639;
-		}
-	</style>
+        .dot.active { 
+            background: #1F3864; 
+        }
+    </style>
 </head>
 <body>
-	<div class="page-wrapper">
-		<div class="header-main">
-			<nav class="navbar" role="navigation" aria-label="Main Navigation">
-				<ul class="nav-list">
-					<li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-					<li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
-					<li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
-					<li class="nav-item"><a class="nav-link" href="portfolio.html">Portfolio</a></li>
-					<li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
-				</ul>
-			</nav>
-		</div>
+    <div class="page-wrapper">
+        <div class="header-main">
+            <nav class="navbar" role="navigation" aria-label="Main Navigation">
+                <ul class="nav-list">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="gallery.html">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="portfolio.html">Portfolio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
 
-		<div class="body-main">
-			<main class="contact-main">
-				<div class="contact-container">
-					<h1>Contact Me</h1>
-					<p class="contact-intro">Reach out to me by my phone number, email, Facebook, or address below.</p>
+        <div class="body-main">
+            <h1 style="text-align: center;">Photo Gallery</h1>
+            <center>
+            <div class="carousel" id="carousel">
+                <div class="slides">
+                    <figure class="slide">
+                        <img src="Me.jfif" alt="Describe image 1">
+                        <figcaption>Me</figcaption>
+                    </figure>
+                    <figure class="slide">
+                        <img src="Cat.jfif" alt="Describe image 2">
+                        <figcaption>Sleeping Cat</figcaption>
+                    </figure>
+                    <figure class="slide">
+                        <img src="Cat2.jfif" alt="Describe image 3">
+                        <figcaption>More Cat</figcaption>
+                    </figure>
+                    <figure class="slide">
+                        <img src="Cat4.jfif" alt="Describe image 3">
+                        <figcaption>Sleepy Cat</figcaption>
+                    </figure>
+                    <button class="nav prev" type="button" aria-label="Previous slide">&#10094;</button>
+                    <button class="nav next" type="button" aria-label="Next slide">&#10095;</button>
+                </div>
+                <div class="dots"></div>
+            </div>
+            <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+            <script>
+                $(document).ready(function () {
+                    const $carousel = $("#carousel");
+                    const $slides = $carousel.find(".slide");
+                    const $dotsBox = $carousel.find(".dots");
+                    const total = $slides.length;
+                    const FADE_TIME = 500;
+                    const DELAY = 2000;
+                    let current = 0;
+                    let timer = null;
 
-					<div class="contact-info">
-						<p><strong>Contact Number:</strong> <a href="tel:09692219312">09692219312</a></p>
-						<p><strong>Gmail:</strong> <a href="mailto:pdaledanielle@gmail.com">pdaledanielle@gmail.com</a></p>
-						<p><strong>Facebook:</strong> <a href="https://web.facebook.com/dale.peralta.792" target="_blank" rel="noopener noreferrer">Dale Peralta</a></p>
-						<p><strong>Address:</strong> 489 Conbalay St., Binakayan, Kawit, Cavite</p>
-					</div>
+                    $slides.hide().eq(0).show();
+                    $slides.each(function (i) {
+                        $("<button>")
+                            .attr({ type: "button", "aria-label": "Go to slide " + (i + 1) })
+                            .addClass("dot" + (i === 0 ? " active" : ""))
+                            .data("index", i)
+                            .appendTo($dotsBox);
+                    });
+                    const $dots = $dotsBox.find(".dot");
+                    function showSlide(index) {
+                        if (index === current) return;
+                        $slides.eq(current).stop(true, true).fadeOut(FADE_TIME);
+                        $slides.eq(index).stop(true, true).fadeIn(FADE_TIME);
+                        $dots.removeClass("active").eq(index).addClass("active");
 
-					<div class="contact-socials">
-						<a href="https://web.facebook.com/dale.peralta.792" target="_blank" rel="noopener noreferrer">Facebook</a>
-						<a href="https://www.instagram.com/didbyda1le/" target="_blank" rel="noopener noreferrer">Instagram</a>
-						<a href="https://www.youtube.com/@paranoid3491" target="_blank" rel="noopener noreferrer">YouTube</a>
-					</div>
-				</div>
-			</main>
-		</div>
+                        current = index;
+                    }
+                    function nextSlide() { showSlide((current + 1) % total);}
+                    function prevSlide() { showSlide((current - 1 + total) % total); }
 
-		<div class="footer-main">
-			<footer class="footer">
-				<div class="footer-content">
-					<div class="footer-text">
-						<h3>Stay Connected!</h3>
-						<p>
-							"Thank you for visiting my website. Connect with me on social media."
-						</p>
-					</div>
-					<div class="footer-social">
-						<h3>Socials</h3>
-						<div class="social-links">
-							<a href="https://www.instagram.com/didbyda1le/">Insta</a>
-							<a href="https://www.youtube.com/@paranoid3491">▶</a>
-							<a href="https://web.facebook.com/dale.peralta.792">f</a>
-						</div>
-					</div>
-				</div>
+                    $carousel.on("click", ".next", nextSlide);
+                    $carousel.on("click", ".prev", prevSlide);
+                    $dotsBox.on("click", ".dot", function () {
+                        showSlide($(this).data("index"));
+                    });
+                    function startAutoplay() {
+                        stopAutoplay();
+                        timer = setInterval(nextSlide, DELAY);
+                    }
+                    function stopAutoplay() {
+                        clearInterval(timer);
+                    }
+                    $carousel.on("mouseenter", stopAutoplay)
+                    .on("mouseleave", startAutoplay);
+                    startAutoplay();
+                    $(document).on("keydown", function (event) {
+                        if (event.key === "ArrowRight"){
+                            nextSlide();
+                        } else if (event.key === "ArrowLeft") {
+                            prevSlide();
+                        }
+                    });
+                });
+            </script>
+            </center>
+        </div>
 
-				<div class="footer-bottom">
-					<p>©2026 All rights Reserved | Created by : Peralta</p>
-				</div>
-			</footer>
-		</div>
-	</div>
+        <div class="footer-main">
+            <footer class="footer">
+                <div class="footer-content">
+                    <div class="footer-text">
+                        <h3>Stay Connected!</h3>
+                        <p>
+                            "Thank you for visiting my website. Connect with me on social media."  
+                        </p>
+                    </div>
+                    <div class="footer-social">
+                        <h3>Socials</h3>
+                        <div class="social-links">
+                            <a href="https://www.instagram.com/didbyda1le/">Insta</a>
+                            <a href="https://www.youtube.com/@paranoid3491">▶</a>
+                            <a href="https://web.facebook.com/dale.peralta.792">f</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="footer-bottom">
+                    <p>©2026 All rights Reserved | Created by : Peralta</p>
+                </div>
+            </footer>
+        </div>
+    </div>
 </body>
 </html>
