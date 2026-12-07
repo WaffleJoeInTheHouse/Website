@@ -47,6 +47,49 @@
 			margin-bottom: 22px;
 		}
 
+		.home-actions {
+			display: flex;
+			justify-content: center;
+			align-items: flex-start;
+			gap: 24px;
+			flex-wrap: wrap;
+			margin-top: 24px;
+		}
+
+		.home-action-group {
+			display: flex;
+			flex-direction: column;
+			align-items: center;
+			gap: 8px;
+		}
+
+		.home-action-label {
+			margin: 0;
+			font-size: 0.95rem;
+			font-weight: 600;
+			color: #1b5e20;
+		}
+
+		.home-btn {
+			display: inline-block;
+			padding: 10px 20px;
+			background-color: #3caf4b;
+			color: #ffffff;
+			text-decoration: none;
+			border-radius: 6px;
+			font-weight: 600;
+			font-size: 0.95rem;
+			transition: background-color 0.3s ease, transform 0.1s ease;
+		}
+
+		.home-btn:hover {
+			background-color: #299639;
+		}
+
+		.home-btn:active {
+			transform: translateY(1px);
+		}
+
 	</style>
 </head>
 
@@ -71,6 +114,17 @@
 					<h1 class="name">Dale Danielle A. Peralta</h1>
 					<h2 class="grade-section">G-12 Cooper</h2>
 					<p class="childtext">Welcome to my space on the web—feel free to explore my work, gallery, and info.</p>
+				</div>
+
+				<div class="home-actions">
+					<div class="home-action-group">
+						<p class="home-action-label">View My work</p>
+						<a href="portfolio.html" class="home-btn">Portfolio</a>
+					</div>
+					<div class="home-action-group">
+						<p class="home-action-label">My Gallery</p>
+						<a href="gallery.html" class="home-btn">Gallery</a>
+					</div>
 				</div>
 			</main>
 		</div>
